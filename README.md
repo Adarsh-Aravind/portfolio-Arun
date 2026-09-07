@@ -2,7 +2,7 @@
 
 A sleek, responsive, and interactive personal portfolio showcasing my journey, projects, and skills as an AI/ML and Data Science enthusiast. Designed to highlight technical proficiencies and continuous learning in intelligent systems and software development.
 
-[View Portfolio Live](https://aruunprakash.github.io/portfolio)
+[View Portfolio Live](https://aruunprakash.netlify.app)
 
 ## Overview
 
