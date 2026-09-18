@@ -49,7 +49,7 @@ To run this project locally:
 I am always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
 
 - **GitHub**: [Aruunprakash](https://github.com/Aruunprakash)
-- **Portfolio**: [aruunprakash.github.io/portfolio](https://aruunprakash.github.io/portfolio)
+- **Portfolio**: [portfolio](https://aruunprakash.netlify.app)
 
 ## Support
 
